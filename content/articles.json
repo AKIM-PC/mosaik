@@ -58,19 +58,22 @@
       "magazine_mois": false
     },
     {
-      "id": "scene-musicale-lualaba",
-      "title": "La scène musicale du Lualaba commence à s’organiser",
-      "category": "m-musik",
-      "date": "2026-11-12",
+      "id": "israel-gadi-eisenkot-succede-netanyahu",
+      "title": "Israel : Gadi Eisenkot succède à Benjamin Netanyahu après 19 ans de pouvoir",
+      "category": "m-actualites",
+      "date": "2026-12-13",
       "author": "Rédaction Mosaik",
-      "image": "https://picsum.photos/seed/mozaik-4/1200/675",
-      "excerpt": "Studios de répétition et soirées réunissent désormais des artistes de plusieurs communes.",
-      "body": "Longtemps isolés, les artistes de la province s’organisent peu à peu. Des studios de répétition ouvrent et des soirées réunissent des publics de plusieurs communes.\n\nLe défi reste la diffusion : sans salles ni radios dédiées, la musique circule surtout par les réseaux.",
+      "image": "/uploads/benjamin.webp",
+      "excerpt": "Après 19 ans cumulés au poste de Premier ministre, Benjamin Netanyahu quitte le pouvoir. Gradi Eisenkot prend la tête du gouvernement israélien.",
+      "body": "Israël : après 19 ans cumulés au pouvoir, Benjamin Netanyahu cède sa place à Gadi Eisenkot\n\nUn changement majeur vient de s'opérer à la tête de l'État israélien. Benjamin Netanyahu n'est plus Premier ministre après avoir dirigé le pays pendant environ 19 années cumulées. Il cède désormais les commandes du gouvernement à Gadi Eisenkot, officiellement investi le 10 décembre 2026.\n\nAncien chef d'état-major de l'armée israélienne et dirigeant du parti Yashar, Gadi Eisenkot a obtenu l'approbation du Parlement israélien, la Knesset, par 58 voix contre 50. Son arrivée au pouvoir met fin au dernier mandat de Benjamin Netanyahu, figure centrale de la vie politique israélienne.\n\nDans son premier discours, le nouveau chef du gouvernement a notamment insisté sur la nécessité de reconstruire l'unité au sein de la société israélienne et de rétablir la position internationale du pays. Il a également annoncé la mise en place d'une commission d'enquête sur les défaillances sécuritaires liées aux événements du 7 octobre 2023.\n\nDe son côté, Benjamin Netanyahu ne quitte pas la vie politique. Désormais chef de l'opposition parlementaire, l'ancien Premier ministre a promis de poursuivre son combat politique et de chercher à reprendre le pouvoir.\n\nL'arrivée de Gadi Eisenkot ouvre ainsi une nouvelle période politique en Israël, dans un contexte marqué par de profondes divisions internes et des défis sécuritaires et diplomatiques importants.",
       "tags": [
-        "musique",
-        "Lualaba"
+        "israel",
+        "benjamin netanyahu",
+        "gadi eisenkot",
+        "nouveau premier ministre",
+        "politique israelienne"
       ],
-      "featured": false,
+      "featured": true,
       "magazine_mois": false
     },
     {
